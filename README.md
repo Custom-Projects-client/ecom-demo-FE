@@ -11,8 +11,8 @@ single origin — required for the httpOnly login cookie.
 | Where | Forwarding |
 |---|---|
 | Local dev | Vite proxy → `http://localhost:4000` (override with `VITE_API_PROXY_TARGET`) |
-| Vercel | `vercel.json` rewrites → `https://swarnika-api.onrender.com` |
-| Netlify | `netlify.toml` redirects → `https://swarnika-api.onrender.com` |
+| Vercel | `vercel.json` rewrites → `https://ecommerce-demo-srlo.onrender.com` |
+| Netlify | `netlify.toml` redirects → `https://ecommerce-demo-srlo.onrender.com` |
 | Docker | `nginx.conf` proxies → `http://api:4000` |
 
 **If your API URL differs**, change it in `vercel.json` (or `netlify.toml`), commit and push.
